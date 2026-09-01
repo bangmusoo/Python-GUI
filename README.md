@@ -36,14 +36,14 @@ This project operates under the **Apache-2.0 License**. Refer to the [LICENSE](L
 
 Your feedback and contributions are invaluable! Feel free to open issues, submit pull requests, or connect for discussions.
 
-- Contact me in [LinkedIn](https://www.linkedin.com/in/ExploAi) for questions.
+- Contact me in [LinkedIn](https://github.com/METEResearch) for questions.
 - ![PRs Welcome](https://img.shields.io/badge/🌐_PRs-Welcome-navy.svg?=for-the-badge) ![Ask me anything](https://img.shields.io/badge/❔_Ask%20me-anything-1abc9c.svg?=for-the-badge)  
 <br>
 
 <div align="center">
   
 ----------------------
-> >  <br/>  &copy; *by Explo*<br/>  <br/>
+> >  <br/>  &copy; *by METE Research*<br/>  <br/>
 > > ![Made with Love](https://img.shields.io/badge/❤️‍🔥_Made%20with-Love-red.svg)
 ----------------------
 
@@ -56,7 +56,7 @@ Your feedback and contributions are invaluable! Feel free to open issues, submit
 
 <div align="center">
 
-[![Stargazers repo roster for @ExploAi/Python-GUI](http://reporoster.com/stars/dark/ExploAi/Python-GUI)](https://github.com/ExploAi/Python-GUI/stargazers)
+[![Stargazers repo roster for @METE Research/Python-GUI](http://reporoster.com/stars/dark/METEResearch/Python-GUI)](https://github.com/METEResearch/Python-GUI/stargazers)
 
 
 
@@ -66,14 +66,14 @@ Your feedback and contributions are invaluable! Feel free to open issues, submit
 
 <div align="center" >
 
-[![Forkers repo roster for @ExploAi/Python-GUI](http://reporoster.com/forks/dark/ExploAi/Python-GUI)](https://github.com/ExploAi/Python-GUI/network/members)
+[![Forkers repo roster for @METE Research/Python-GUI](http://reporoster.com/forks/dark/METEResearch/Python-GUI)](https://github.com/METEResearch/Python-GUI/network/members)
 
 </div>
 
 ## Contributors
 
-<a href = "https://github.com/ExploAi">
-  <img src = "https://contrib.rocks/image?repo=ExploAi/Python-GUI"/>
+<a href = "https://github.com/METEResearch">
+  <img src = "https://contrib.rocks/image?repo=METEResearch/Python-GUI"/>
 </a>
 
 
@@ -83,15 +83,15 @@ Your feedback and contributions are invaluable! Feel free to open issues, submit
 
 <!--THANKS-->
  <p align="center">
-<a href="https://www.buymeacoffee.com/ExploAi"><img src="https://img.buymeacoffee.com/button-api/?text=Buy me a coffee&emoji=☕&slug=ExploAi&button_colour=5F7FFF&font_colour=ffffff&font_family=Poppins&outline_colour=000000&coffee_colour=FFDD00" /></a>
+<a href="https://www.buymeacoffee.com/METE Research"><img src="https://img.buymeacoffee.com/button-api/?text=Buy me a coffee&emoji=☕&slug=METE Research&button_colour=5F7FFF&font_colour=ffffff&font_family=Poppins&outline_colour=000000&coffee_colour=FFDD00" /></a>
 </p>
 
-![GitHub last commit (by committer)](https://img.shields.io/github/last-commit/ExploAi/Python-GUI?style=social)
+![GitHub last commit (by committer)](https://img.shields.io/github/last-commit/METEResearch/Python-GUI?style=social)
 
 </div>
 <div align="center">
 
-![GitHub License](https://img.shields.io/github/license/ExploAi/Python-GUI?style=social)
+![GitHub License](https://img.shields.io/github/license/METEResearch/Python-GUI?style=social)
 
 
 
@@ -106,14 +106,14 @@ Your feedback and contributions are invaluable! Feel free to open issues, submit
 
 <p align="center"><a href="#"><img src="https://img.shields.io/badge/Back%20to%20top--lightgrey?style=social" alt="Back to top" height="20"/></a></p>
 
-<a href = "https://github.com/ExploAi">
+<a href = "https://github.com/METEResearch">
   <img src = "border.gif" width="100%"/>
 </a>
 
-<a href = "https://github.com/ExploAi">
+<a href = "https://github.com/METEResearch">
   <img src = "ciber-coding.gif" width="100%"/>
 </a>
 
-<a href = "https://github.com/ExploAi">
+<a href = "https://github.com/METEResearch">
   <img src = "border.gif" width="100%"/>
 </a>
